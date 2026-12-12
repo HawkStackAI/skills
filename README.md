@@ -1,6 +1,6 @@
 # HawkStack Skills
 
-A curated best-of library of Agent Skills: the instruction folders that teach AI coding agents how to do specific jobs well. Every skill in this repo was screened from a named public upstream, deduplicated against the rest of the set, and kept only where it was the strongest version of its job. Sixty skills, organized in six sets.
+A curated best-of library of Agent Skills: the instruction folders that teach AI coding agents how to do specific jobs well. Every skill in the six curated sets was screened from a named public upstream, deduplicated against the rest of the set, and kept only where it was the strongest version of its job. Sixty skills, organized in six sets.
 
 Maintained by HawkStack AI.
 
@@ -17,6 +17,16 @@ cp -r skills/tdd ~/.claude/skills/
 ```
 
 - Tooling that discovers skills in the `skills/*/SKILL.md` layout (such as the `skills` CLI used by the upstream projects) can read this repo directly.
+
+## Real estate integrations
+
+[RELTO MLS photo rules](skills/relto-mls-rules/SKILL.md) is a first-party addition outside the six curated sets. Look up disclosure placement, on-image restrictions and original-photo requirements before exporting a virtually staged listing. The lookup sends the MLS name to RELTO without a photo or API key.
+
+```sh
+npx skills add HawkStackAI/skills --skill relto-mls-rules
+```
+
+[JavaScript, Python and n8n examples](https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/docs/quickstart.md) · [Upstream source](https://github.com/HawkStackAI/mls-imagery-policy-schema/tree/44228e09b3ab6e2791103af9d0ee9ae1893454fd/skills/relto-mls-rules) · [Apache 2.0](skills/relto-mls-rules/LICENSE)
 
 ## The sets
 
